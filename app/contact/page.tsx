@@ -3,8 +3,8 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Phone, Mail, MapPin, Clock, Users } from "lucide-react"
-import Header from "@/components/header"
-import Footer from "@/components/footer"
+import Header from "@/components/Header"
+import Footer from "@/components/Footer"
 
 export default function ContactPage() {
   return (
